@@ -92,7 +92,7 @@ document.querySelectorAll("[data-stack]").forEach((el) => {
 /* ---------- Typing effect ---------- */
 (function () {
   const el = document.getElementById("typed");
-  const roles = ["Electronics Engineering student", "AI/ML Engineer", "Aspiring AI researcher"];
+  const roles = ["Electronics Engineering student", "AI/ML Engineer"];
   if (reduceMotion) { el.textContent = roles.join(" | "); return; }
   let r = 0, c = 0, del = false;
   (function tick() {
